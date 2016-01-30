@@ -2,13 +2,13 @@
 
 Here are the approaches I'm currently working on:
 
-### [1. Basic convolution network](https://github.com/koratel/nn_cifar10/wiki/Convolutional-network)
-Code adapted from the [MNIST convolutions example](https://sites.google.com/a/cs.uni.wroc.pl/jch/teaching/neuralnetworks15/materialsforlectures710/10-convolutions.ipynb). After adjusting architecture and parameters, current best result is 24.63% test error.
+### [1. Basic convolutional network](https://github.com/koratel/nn_cifar10/wiki/Convolutional-network)
+Code adapted from the [MNIST convolutions example](https://sites.google.com/a/cs.uni.wroc.pl/jch/teaching/neuralnetworks15/materialsforlectures710/10-convolutions.ipynb). After adjusting architecture and parameters, I achieved 75.43% accuracy on test data.
 
 
 ### [2. SVM classification](https://github.com/koratel/nn_cifar10/wiki/SVM)
-I'm trying to replicate results from [suggested paper](http://ai.stanford.edu/~ang/papers/nipsdlufl10-AnalysisSingleLayerUnsupervisedFeatureLearning.pdf). Current best results are ~33% test error.
+I'm trying to reproduce results from [suggested paper](http://ai.stanford.edu/~ang/papers/nipsdlufl10-AnalysisSingleLayerUnsupervisedFeatureLearning.pdf). Current results are around 66% test accuracy.
 
 
 ### [3. Combining both approaches](https://github.com/koratel/nn_cifar10/wiki/Combined-approach)
-The idea is to take mapped data used for SVM classification and train a standard neural network with fully connected layers. As reported in the paper, Linear SVM can achieve over 75% accuracy on mapped data, so neural network might do even better. First results are not very succesfull - ~50% test error.
+The idea is to take mapped data used for SVM classification and train a standard neural network with fully connected layers. As reported in the paper, Linear SVM can achieve over 75% accuracy on mapped data, so neural network might do even better. First results are not very succesfull - ~50% accuracy.
