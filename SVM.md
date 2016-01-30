@@ -1,0 +1,1 @@
+I'm trying to reproduce results from [suggested paper](http://ai.stanford.edu/~ang/papers/nipsdlufl10-AnalysisSingleLayerUnsupervisedFeatureLearning.pdf). Current best results are ~33% test error.
