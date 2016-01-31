@@ -8,7 +8,7 @@
 
 ### Main result:
 
-### [1. Basic convolutional network](https://github.com/koratel/nn_cifar10/wiki/Convolutional-network)
+### [1. Convolutional network](https://github.com/koratel/nn_cifar10/wiki/Convolutional-network)
 I adapted the code from the [MNIST convolutions example](https://sites.google.com/a/cs.uni.wroc.pl/jch/teaching/neuralnetworks15/materialsforlectures710/10-convolutions.ipynb). After adjusting architecture and parameters, I achieved 75.43% accuracy on test data. Generating synthetic data improved that to **82.18%**.
 
 
