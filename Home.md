@@ -1,3 +1,5 @@
+# CIFAR 10 classification
+
 Project for the Neural Networks course.
 
 > An ultimate goal of the course project is to develop an automatic classifier based on machine learning techniques that is able to distinguish between 10 types of images available at the CIFAR-10 dataset: https://www.cs.toronto.edu/~kriz/cifar.html
