@@ -8,16 +8,18 @@ Project for the Neural Networks course.
 
 > The data are split into five training batches and one test batch. As a matter of fact, the proposed classificator can only be trained with the training batches. The test batch will be used exclusively for evaluating purpose in order to assure a fair comparison. _[(link)](https://sites.google.com/a/cs.uni.wroc.pl/jch/teaching/neuralnetworks15/projectassignment)_
 
-### Result: 82.18%
+### Result: 82.24%
 
 ### [Code](https://github.com/koratel/nn_cifar10/blob/master/cifar10-convolutions.ipynb)
+
+### [Test results](https://raw.githubusercontent.com/koratel/nn_cifar10/master/test_results.txt)
 
 
 I adapted the code from the [MNIST convolutions example](https://sites.google.com/a/cs.uni.wroc.pl/jch/teaching/neuralnetworks15/materialsforlectures710/10-convolutions.ipynb). Increasing number of filters and adding two more fully connected layers proved sufficient for passing minimum requirements. After adjusting parameters, I achieved 75.43% accuracy on test data. The network were able to reach over 99% accuracy on training data, so the general idea was to try to lower variance. First attempt - adding random noise to input, wasn't successfull, but the second one worked really well - instead of adding noise, let's move the pictures randomly by a couple pixels.
 
 ### Main improvement - generating synthetic data
 
-To lower variance the training input is "shaken" - each picture from the batch is randomly shifted by up to 4 pixels, independently vertically and horizontally (elements that are shifted beyond the edge are re-introduced on the opposite side). This artificially increases the training set size 81 times and decreases the network's ability to over-fit - it can no longer easily achieve >99% accuracy on the training data. In result the test data accuracy significantly improved from 75.43% to 82.18%.
+To lower variance the training input is "shaken" - each picture from the batch is randomly shifted by up to 4 pixels, independently vertically and horizontally (elements that are shifted beyond the edge are re-introduced on the opposite side). This artificially increases the training set size 81 times and decreases the network's ability to over-fit - it can no longer easily achieve >99% accuracy on the training data. In result the test data accuracy significantly improved from 75.43% to 82.24%.
 
 The downside is increased training time (around 4 times longer), but the improvement in accuracy fully justifies that.
 
